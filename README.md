@@ -1,2 +1,2 @@
-# Windows-process-displayer
-A simple one file C program to display + auto refresh for displaying active windows processes in a terminal_
+# Windows process displayer
+Contains only one simple C program for displaying windows processes in a terminal in a "pulsating" way, you may change it as per the time period you wish. <br> <br> <hr> 
